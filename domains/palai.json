@@ -1,1 +1,22 @@
 
+{
+  "owner": {
+    "username": "IIkerPatrik"
+  },
+  "records": {
+    "MX": [
+      {
+        "target": "mx01.mail.icloud.com",
+        "priority": 10
+      },
+      {
+        "target": "mx02.mail.icloud.com",
+        "priority": 10
+      }
+    ],
+    "TXT": [
+      "apple-domain=aT3uVvkVQon08w60",
+      "v=spf1 include:icloud.com ~all"
+    ]
+  }
+}
